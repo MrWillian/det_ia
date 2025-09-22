@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  processor-ia:
+    build: .
+    volumes:
+      - ./app/output:/app/output
+      - ./app/input:/app/input
+    env_file:
+      - ./app/.env
+    environment:
+      - PYTHONUNBUFFERED=1
